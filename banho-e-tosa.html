@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <a href="index.html">Home</a><br><br>
+
+        <h1>Agendamento para banho e tosa</h1>
+            <h2>Faça o seu agendamento com pelo menos 48 horas de antecedência</h2>
+    
+    <form action="/formularioDono">
+        <fieldset>
+            <legend>Identificação do dono do animal</legend>
+
+            <label for="nomedono">Nome: </label>
+            <input type="text" name="nomedono" id="nomedono" placeholder="Digite seu nome">
+       <br>   
+            <label for="Endereço">Endereço: </label><br>
+            <input type="text" name="endereço" id="Endereço" placeholder="Digite seu endereço"><br><br>
+
+            <label for="cep">CEP: </label>
+            <input type="text" name="cep" id="cep" placeholder="XXXXX-XXX"><br>
+
+            <label for="email">Email: </label><br>
+            <input type="email" name="email" id="email" placeholder="Digite seu email"><br><br>
+
+            <label for="tel/cel">Tel/Cel: </label>
+            <input type="number" name="tel" id="tel/cel" placeholder="99 99999-9999"><br>
+        </fieldset>
+    </form>
+  
+    <form action="/FormularioAnimal">
+        <fieldset>
+            <legend>Animal</legend>
+            <label for="nomeAnimal">Nome: </label>
+            <input type="text" name="nomeanimal" id="nomeAnimal" placeholder="Digite o nome do animal"><br>
+
+            <label for="porte">Porte do animal: </label>
+            <input type="radio" name="porte" id="pequeno">
+            <label for="pequeno">Pequeno</label>
+            
+            <input type="radio" name="porte" id="medio">
+            <label for="medio">Medio</label>
+            
+            <input type="radio" name="porte" id="grande">
+            <label for="grande">Grande</label>
+<br><br>
+            <label for="tipotosa">Tipo de tosa: </label>
+            <select name="tipotosa" id="tipotosa">
+                <option value="1">Nenhuma</option>
+                <option value="2">Tosa Padrão</option>
+                <option value="3">Tosa Higienica</option>
+                <option value="4">Tosa na tesoura</option>
+                <option value="5">Tosa bebê</option>
+            </select>
+<br><br>
+        
+        <label for="obs">Observações</label>
+        <br><textarea name="obs" id="obs" rows="5" cols="40" placeholder="Digite alguma informaçao do animal se necessario"></textarea>
+        </fieldset> 
+    </form>
+
+    <form action="/horario">
+        <fieldset>
+            <legend>Horário - Obs: Não atendemos aos domingos e às segundas-feiras</legend>
+            <label for="dias">Indique os dias da semana de sua preferência: <br></label>
+                <input type="checkbox" name="dias" id="idterca">
+                <label for="terca">Terça-Feira</label>
+
+                <input type="checkbox" name="dias" id="idquarta">
+                <label for="">Quarta-Feira</label>
+
+                <input type="checkbox" name="dias" id="idquinta">
+                <label for="">Quinta-Feira</label>
+
+                <input type="checkbox" name="dias" id="idsexta">
+                <label for="">Sexta-Feira</label>
+
+                <input type="checkbox" name="dias" id="idsabado">
+                <label for="">Sábado</label>
+
+<br><br>
+                <label for="data1">Primeira opçao de horario</label>
+                <input type="date" name="data1" id="data1">
+<br><br>               
+                <label for="data2">Primeira opçao de horario</label>
+                <input type="date" name="data2" id="data2">
+<br><br>
+        </fieldset>
+    </form>
+
+<a href="obrigado.html"> <button type="submit">Enviar</button></a>    
+</body>
+</html>
